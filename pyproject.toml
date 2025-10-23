@@ -1,0 +1,7 @@
+[project]
+name = "simple-coap-proxy"
+version = "0.1.0"
+description = "Very simple CoAP to HTTP proxy server"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = ["aiocoap", "aiohttp", "requests"]
